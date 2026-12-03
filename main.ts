@@ -15,7 +15,9 @@
 //      slowly dissolving into nothing. That is exactly what 177 entries and
 //      $0.00278 in prizes feels like: not a crash, a melt. No other single
 //      emoji says "slow financial disintegration" with a face on it.
-// Running the program prints that one emoji, and nothing else.
+// Running the program prints that one emoji, and nothing else. (Revised
+// twice: first held in a list, then returned to this direct form — the
+// printed emoji never changed.)
 
 const emoji = "🫠";
 
